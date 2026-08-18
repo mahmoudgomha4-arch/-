@@ -1,0 +1,10 @@
+{
+    "name":"مش مهم",
+    "icons":[
+        {
+            "src":"img/secret.jpg",
+            "size":"512x512",
+            "type":"image.jpg"
+        }
+    ]
+}
